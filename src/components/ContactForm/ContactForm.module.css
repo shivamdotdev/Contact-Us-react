@@ -1,0 +1,61 @@
+.container{
+    display: flex;
+    max-width:1000px;
+    margin: 0 auto;
+    margin-top: 20px;
+    align-items: end;
+}
+
+.top_btn{
+    display:flex;
+    gap: 32px;
+}
+
+.contact_form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.contact_form form{
+    display: flex;
+    gap:20px;
+    flex-direction: column;
+    padding-bottom: 20px;
+    justify-content: start;
+    margin-right: 20px;
+  
+}
+
+.form_control{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.form_control input{
+    height: 40px;
+    border-radius: 8px;
+    padding: 0 8px;
+    margin-top: 15px;
+}
+
+.form_control label{
+position: absolute;
+top: 4px;
+left: 18px;
+font-size: 14px;
+font-weight: 600;
+background-color: white;
+padding: 0 10px;
+}
+
+.form_control textarea{
+border: 2px solid black;
+border-radius: 8px;
+}
+
+
